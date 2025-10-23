@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Página con Contenedores Cuadrados</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: linear-gradient(to bottom, #e59866 20%, #163E35 50%);
+      height: 100vh;
+    }
+
+    .contenedor-superior {
+      background-color: #e59866;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .contenedor-horizontal {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 50px;
+    }
+
+    .caja {
+      width: 200px;
+      height: 200px;
+      background-color: #f0f0f0;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .caja1 {
+      border: 4px solid #ff5733; /* rojo anaranjado */
+    }
+
+    .caja2 {
+      border: 4px solid #3498db; /* azul */
+    }
+
+    .caja3 {
+      border: 4px solid #28b463; /* verde */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contenedor-superior">
+    <h1>Contenedor Superior</h1>
+  </div>
+
+  <div class="contenedor-horizontal">
+    <div class="caja caja1">Caja 1</div>
+    <div class="caja caja2">Caja 2</div>
+    <div class="caja caja3">Caja 3</div>
+  </div>
+
+</body>
+</html>

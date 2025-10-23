@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Página con Perfiles</title>
+  <meta name="viewport" content="width=1300">
+  <style>
+    @font-face {
+      font-family: 'Adelia';
+      src: url('fuentes/Adelia.otf') format('opentype');
+    }
+
+    @font-face {
+      font-family: 'Scriptorial';
+      src: url('fuentes/Scriptorial.ttf') format('truetype');
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+    }
+
+    .contenedor-global {
+      width: 1300px;
+      margin: 0 auto;
+    }
+
+    header {
+      background-image: Url('imagenes/textura10.jpg');
+      min-height: 100px;
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-sizing: border-box;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between; /* Logo a la izq, botones a la der */
+      width: 100%;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .logo2 {
+      height: 65px;
+    }
+
+    .botones {
+      display: flex;
+      gap: 40px;      /* más separación entre botones */
+      flex-wrap: nowrap;
+      align-items: center;
+    }
+
+    .botones button {
+      padding: 10px 20px;
+      background-color: transparent;
+      color: #F5F5F5;
+      border: none;
+      border-top: 2px solid #F5F5F5;
+      border-bottom: 2px solid #F5F5F5;
+      border-radius: 0;
+      cursor: pointer;
+      font-size: 16px;
+      font-family: "Skinny Jeans Solid", Arial, sans-serif;
+      transition: all 0.3s;
+    }
+
+    .botones button:hover {
+      background-color: #F5F5F5;
+      color: #06402B; /* contraste al hacer hover */
+    }
+
+    main {
+      padding-top: 160px;
+    }
+
+    .seccion-perfiles {
+      background-image: url('imagenes/esencia.jpg');
+      padding: 60px 40px;
+      min-height: 600px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .perfil-grid {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .perfil-grid a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .perfil {
+      background: #f5f5f5;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      width: 250px;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .perfil:hover {
+      transform: translateY(-5px);
+    }
+
+    .perfil img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .perfil h3 {
+      margin: 10px 0 5px;
+      font-family: 'Adelia', cursive;
+      color: #163E35;
+      font-size: 22px;
+    }
+
+    .perfil p {
+      font-family: 'Scriptorial', cursive;
+      font-size: 16px;
+      color: #555;
+    }
+
+    .seccion {
+      min-height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end; /* contenido hacia la derecha */
+      font-size: 28px;
+      font-weight: bold;
+      padding: 40px;
+    }
+
+    /* --- NUEVO ESTILO --- */
+    .seccion p {
+      max-width: 800px;   /* ancho máximo del bloque */
+      margin-left: auto;  /* lo empuja a la derecha */
+      text-align: justify;  /* texto alineado a la derecha */
+      font-weight: normal;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    #seccion3 { background-color: #06402B; color: white; }
+    #seccion4 { background-color: #06402B; color: white; }
+    #seccion5 { background-color: #06402B; color: white; }
+    #seccion6 { background-color: #06402B; color: White; }
+  </style>
+</head>
+<body>
+
+  <div class="contenedor-global">
+    <header>
+      <div class="header-content">
+        <img src="imagenes/logo2.png" alt="Logo2" class="logo2">
+        <div class="botones">
+          <a href="taytanuevo.html"><button>INICIO</button></a>
+          <a href="sobrenosotros.html"><button>SOBRE NOSOTROS</button></a>
+          <a href="shop.html"><button>NATURAL INGREDIENTS B2B</button></a>
+          <a href="b2c.html"><button>SHAMANIC WELLBEING B2C</button></a>
+          <a href="contacto.html"><button>CONTACTO</button></a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- SECCIÓN PERFILES -->
+      <div class="seccion-perfiles">
+        <h2 style="text-align:center; font-family:'Adelia'; color:#163E35;">Nuestros pilares</h2>
+        <div class="perfil-grid">
+          <a href="#seccion3">
+            <div class="perfil">
+        
+              <h3>Sostenibilidad</h3>
+              
+            </div>
+          </a>
+          <a href="#seccion4">
+            <div class="perfil">
+              
+              <h3>Comercio justo</h3>
+              
+            </div>
+          </a>
+          <a href="#seccion5">
+            <div class="perfil">
+              
+              <h3>Trazabilidad</h3>
+              
+            </div>
+          </a>
+          <a href="#seccion6">
+            <div class="perfil">
+              
+              <h3>Bienestar integral</h3>
+             
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- SECCIONES DESTINO -->
+      <div id="seccion3" class="seccion">
+        <p>En nuestra empresa, la sostenibilidad no es una opción: es el corazón de todo lo que hacemos. Nos guiamos por una profunda conexión con la Tierra y una responsabilidad activa hacia su cuidado, honrando cada recurso natural que utilizamos.
+
+Nuestros productos —aceites esenciales, cuarzos y Palo Santo— son obtenidos mediante prácticas sostenibles, éticas y respetuosas con el medio ambiente. El Palo Santo es recolectado exclusivamente de madera caída de forma natural, sin causar daño a los bosques; los aceites esenciales provienen de cultivos responsables o recolecciones silvestres reguladas; y los cuarzos se extraen bajo procesos que minimizan el impacto en los ecosistemas.
+
+Reducimos la huella ecológica en cada paso de la cadena, promoviendo envases reutilizables, materiales biodegradables y procesos de producción de bajo impacto.
+
+Colaboramos con comunidades locales que protegen y conocen profundamente su territorio, integrando saberes ancestrales y promoviendo un modelo económico circular, donde la naturaleza y el ser humano coexisten en equilibrio.
+
+Creemos en una espiritualidad conectada con el planeta. Por eso, cada producto que llega a tus manos es una manifestación de armonía: contigo, con quienes lo elaboran y con la Tierra que lo nutre.</p>
+      </div>
+
+      <div id="seccion4" class="seccion">
+        <p>En nuestra empresa, creemos que el bienestar verdadero comienza con el respeto: respeto por la naturaleza, por las culturas originarias y por las personas que hacen posible cada uno de nuestros productos.
+
+Nos guiamos por los principios del comercio justo, estableciendo relaciones directas y transparentes con comunidades productoras en la Amazonía, los Andes y otras regiones de Perú. Pagamos precios justos que reconocen no solo el valor del trabajo, sino también el saber ancestral detrás de cada aceite esencial, cuarzo o trozo de Palo Santo.</p>
+      </div>
+
+      <div id="seccion5" class="seccion">
+        <p>En nuestra empresa, creemos que la trazabilidad no solo garantiza calidad, sino también confianza y respeto por todos los involucrados.
+
+Por eso, implementamos sistemas de trazabilidad que permiten seguir el recorrido de cada materia prima, desde su origen en la naturaleza hasta el producto final que llega a ti. Esto significa que podemos identificar:
+
+Dónde fue recolectado o cultivado cada ingrediente.
+
+Quiénes participaron en su extracción o elaboración.
+
+Bajo qué condiciones ambientales, sociales y éticas se obtuvo.
+
+Esta transparencia no solo protege los ecosistemas y a las comunidades locales, sino que también te permite a ti, como consumidor consciente, tomar decisiones informadas y alineadas con tus valores.</p>
+      </div>
+
+      <div id="seccion6" class="seccion">
+        <p>Creemos que el verdadero bienestar va más allá de lo físico. Es un equilibrio profundo entre cuerpo, mente, espíritu y la conexión con la naturaleza. Por eso, cada uno de nuestros productos está diseñado para acompañarte en un camino de armonía personal y energética, sin descuidar el entorno del que provienen.
+
+Nuestros aceites esenciales, cuarzos y Palo Santo no son solo elementos naturales: son herramientas de transformación que honran saberes ancestrales, respetan el ciclo de la vida y fomentan prácticas conscientes.</p>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>

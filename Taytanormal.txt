@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Página con Contenedores Cuadrados</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: linear-gradient(to bottom, #C2B280 30%, #4e4327 50%);
+      height: 100vh;
+    }
+
+    .contenedor-superior {
+      background-image: url('imagenes/tayta.jpg'); 
+      background-size: cover;
+      background-position: left;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .contenedor-superior h1 {
+      background-color: rgba(0, 0, 0, 0.4);
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+
+    .contenedor-horizontal {
+      display: flex;
+      justify-content: center;
+      gap: 150px;
+      padding: 50px;
+    }
+
+    .caja {
+      width: 300px;
+      height: 300px;
+      background-color: #f0f0f0;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .caja1 {
+      border: 4px solid #463e2a;
+	background-image: url('imagenes/palosanto.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+    }
+
+    .caja2 {
+      border: 4px solid #463e2a;
+	background-image: url('imagenes/sahumerio.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+    }
+
+    .caja3 {
+      border: 4px solid #463e2a;
+	background-image: url('imagenes/sandalo.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contenedor-superior">
+    <h1>Contenedor Superior</h1>
+  </div>
+
+  <div class="contenedor-horizontal">
+    <div class="caja caja1">Caja 1</div>
+    <div class="caja caja2">Caja 2</div>
+    <div class="caja caja3">Caja 3</div>
+  </div>
+
+</body>
+</html>
